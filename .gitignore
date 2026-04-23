@@ -1,0 +1,5 @@
+.codex_tmp/
+.vs/
+bin/
+obj/
+*.dgspec.json

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep:*)",
+      "Bash(dotnet build:*)",
+      "Bash(npm install:*)",
+      "Bash(mysql:*)",
+      "Bash(python /tmp/db_investigate.py)",
+      "Bash(powershell -Command ':*)",
+      "Bash(/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe *)",
+      "Bash($MYSQL *)",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -h 172.16.0.10 -u erpapp \"-pywr8zxzDbNj^K\\)y#_Ht3\" lcs_hr --table -e \"SHOW COLUMNS FROM hr_vas_incentive_detail LIMIT 20;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -h 172.16.0.10 -u erpapp \"-pywr8zxzDbNj^K\\)y#_Ht3\" lcs_hr --table -e \"SHOW COLUMNS FROM hr_locationmapping;\")",
+      "Skill(update-config)",
+      "Bash(where mysql *)",
+      "Bash(where mysql.exe)"
+    ]
+  }
+}

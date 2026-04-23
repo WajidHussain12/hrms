@@ -1,0 +1,32 @@
+section
+VALIDATION_SUMMARY
+table_name	real_rows	test_rows	real_only_count	test_only_count	mismatch_count
+cod_returnshipments	59	59	0	0	59
+hr_acknowledgment	5	333	NULL	NULL	NULL
+hr_all_cod_consignment	48968	24483	2	0	2
+hr_cash_consignments	4813	4813	0	0	3
+hr_codcommission	38	38	0	0	14
+hr_codreturncommission	10	10	0	0	1
+hr_codreturncommissionprocess	10	10	0	0	1
+hr_codreturn_consignments	722	723	0	1	0
+hr_cod_consignments	15012	15012	0	0	0
+hr_commissionprocess	95	84	28	17	0
+hr_empcommadjdtl	8	5	5	2	3
+hr_olecommission	4	135	1	132	1
+hr_olecommission DUPES	0	0	0	0	0
+hr_olecommissionprocess	65	150	1	86	8
+hr_rbi_incentive_detail	7689	7689	0	0	44
+hr_vas_incentive_detail	1267	1306	0	39	0
+section
+AMOUNTS_SUMMARY
+metric	real_value	test_value
+Cash BaseCommission total	48710.04	46946.04
+Cash VASCommission total	10.00	10.00
+COD Commission total	222925.00	222925.00
+OLE Commission (process) total	43178.50	97434.73
+OVERLAND in CommProcess	2491.64	2491.64
+COD in CommProcess	221595.00	221595.00
+RBI FinalIncentive total	37208.85	37414.08
+Adjustments total	3246.31	5456.46
+section
+ACK_TEST_BREAKDOWN

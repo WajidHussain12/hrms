@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(where:*)",
+      "Bash(mysql:*)",
+      "Bash(dotnet run:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)",
+      "Bash(powershell:*)",
+      "Bash(xargs grep:*)",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\":*)",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\":)",
+      "Read(//c/Program Files/MySQL/**)",
+      "Read(//c/xampp/mysql/**)",
+      "Read(//c/mysql/**)",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\":*)",
+      "Bash(where mysql:*)",
+      "Bash(grep:*)",
+      "Bash(python3 -c \"import pymysql; print\\('pymysql ok'\\)\")",
+      "Bash(python -c \"import pymysql; print\\('pymysql ok'\\)\")",
+      "Bash(python3)",
+      "Bash(python3 -c ':*)",
+      "Bash(python3 -)",
+      "Bash('C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe' -h 172.16.0.10 -u erpapp '-pywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 -e ':*)",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.10 -u erpapp -p'ywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 -e \"SHOW DATABASES;\")",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.10 -u erpapp -p'ywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 -e \"DESCRIBE lcs_hr.hr_rbi_incentive_detail;\")",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.10 -u erpapp -p'ywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 -e \"DESCRIBE lcs_hr.hr_ole_vas_incentive_detail;\")",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.10 -u erpapp -p'ywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 -e \"DESCRIBE lcs_hr.hr_codreturn_consignments;\")",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.10 -u erpapp -p'ywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 --max_allowed_packet=1M -e \"SELECT year, month, COUNT\\(*\\) as cnt FROM lcs_hr.hr_rbi_incentive_detail WHERE Station_id='00592' GROUP BY year, month ORDER BY year DESC, month DESC LIMIT 8;\")",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.10 -u erpapp -p'ywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 -e \"SELECT Emp_No, LocationId, FromDate, ToDate FROM lcs_hr.hr_employeelocationdetails WHERE Emp_No='00000000026547';\")",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.10 -u erpapp -p'ywr8zxzDbNj^K\\)y#_Ht3' -P 3306 --ssl-mode=DISABLED --connect-timeout=15 -e \"SELECT COUNT\\(*\\) as cnt FROM lcs_hr.hr_codreturn_consignments WHERE Station_id='00592' AND COURIER_ID='05045' AND Year=2026;\")",
+      "Bash('C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe' -h 172.16.0.7 -u lcs '-ptr@ck359#' -P 3306 --ssl-mode=DISABLED --connect-timeout=10 -e ':*)",
+      "Bash(\"C:\\\\Program Files\\\\MySQL\\\\MySQL Server 8.0\\\\bin\\\\mysql.exe\" -h 172.16.0.7 -u lcs -p'tr@ck359#' -P 3306 --ssl-mode=DISABLED --connect-timeout=10 -e \"SELECT Cour_Id, COUNT\\(*\\) as c FROM lcs_hr.hr_rbi_incentive_detail_feb_2026 WHERE Cour_Id='05045' LIMIT 3;\")"
+    ]
+  }
+}
